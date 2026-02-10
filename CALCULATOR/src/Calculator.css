@@ -1,0 +1,122 @@
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+  background: #1a1a2e;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 320px;
+  width: 100%;
+}
+
+.display {
+  background: #0f3460;
+  color: #00d4ff;
+  font-size: 2.5rem;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: right;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+  word-break: break-all;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-number {
+  background: #16213e;
+  color: #ffffff;
+  border: 2px solid #0f3460;
+}
+
+.btn-number:hover {
+  background: #0f3460;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.btn-operation {
+  background: #e94560;
+  color: #ffffff;
+  border: 2px solid #c41e47;
+}
+
+.btn-operation:hover {
+  background: #c41e47;
+  box-shadow: 0 0 10px rgba(233, 69, 96, 0.5);
+}
+
+.btn-equals {
+  background: #4da6ff;
+  color: #ffffff;
+  border: 2px solid #0077cc;
+  grid-column: span 1;
+}
+
+.btn-equals:hover {
+  background: #0077cc;
+  box-shadow: 0 0 10px rgba(77, 166, 255, 0.5);
+}
+
+.btn-function {
+  background: #ff6b6b;
+  color: #ffffff;
+  border: 2px solid #e63946;
+  font-weight: 600;
+}
+
+.btn-function:hover {
+  background: #e63946;
+  box-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+}
+
+.btn-zero {
+  grid-column: span 1;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 15px;
+  }
+
+  .display {
+    font-size: 2rem;
+    padding: 15px;
+  }
+
+  .btn {
+    padding: 15px;
+    font-size: 1.1rem;
+  }
+}
